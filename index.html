@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhaaga | Clothing Store</title><link rel="stylesheet" href="style.css"></head><body>
+<p class="bar">Free delivery on orders above Rs. 5,000</p>
+<header><a class="logo" href="#">DHAAGA</a><nav><a href="#shop">Shop</a><a href="#new">Lookbook</a><a href="#store">Our store</a><a href="#order">Order</a><a href="#faq">Help</a></nav><button id="open">Bag (<b id="count">0</b>)</button></header>
+<div class="hero"><h1>Everyday clothes, well made</h1><p>New season arrivals for men and women.</p><a class="btn" href="#shop">Shop now</a></div>
+<section><h2>Shop by category</h2><div class="cats"><a href="#shop" data-cat="Men"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&q=70&w=800" alt="Men" loading="lazy"><span>Men</span></a><a href="#shop" data-cat="Women"><img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&q=70&w=800" alt="Women" loading="lazy"><span>Women</span></a><a href="#shop" data-cat="Shoes"><img src="https://images.unsplash.com/photo-1637228393246-c38a4b3d2011?auto=format&fit=crop&q=70&w=800" alt="Shoes" loading="lazy"><span>Shoes</span></a></div></section>
+<section id="shop"><h2>All products</h2><div class="tools"><div id="filters"></div><input id="search" type="search" placeholder="Search products" aria-label="Search products"><select id="sort" aria-label="Sort"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div><div class="grid" id="products"></div></section>
+<div class="sale"><h2>Winter sale</h2><p>Use code DHAAGA10 in your bag for 10% off.</p></div>
+<section id="new"><h2>Lookbook</h2><div class="grid"><img src="https://images.unsplash.com/photo-1540221652346-e5dd6b50f3e7?auto=format&fit=crop&q=70&w=800" alt="Dhaaga lookbook" loading="lazy"><img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&q=70&w=800" alt="Dhaaga lookbook" loading="lazy"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=70&w=800" alt="Dhaaga lookbook" loading="lazy"></div></section>
+<section id="store" class="wide"><img src="https://images.unsplash.com/photo-1567958451986-2de427a4a0be?auto=format&fit=crop&q=70&w=900" alt="Outside the store" loading="lazy"><div><h2>Visit our store</h2><p>12 Example Street, Karachi<br>Open daily, 11 am to 10 pm<br>Phone: 0300 0000000<br>hello@example.com</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tariq+Road+Karachi">Open location in Google Maps</a></div></section>
+<section id="order"><h2>Place your order</h2><div id="summary"></div>
+<form id="orderForm">
+<input name="name" required placeholder="Full name" aria-label="Full name">
+<input name="phone" type="tel" required pattern="03[0-9]{2}[- ]?[0-9]{7}" placeholder="Phone (03XX XXXXXXX)" title="11 digit number starting with 03" aria-label="Phone">
+<input name="email" type="email" placeholder="Email (optional)" aria-label="Email">
+<textarea name="address" required rows="3" placeholder="Full address: house, street, area" aria-label="Address"></textarea>
+<input name="city" required placeholder="City" aria-label="City">
+<input name="landmark" placeholder="Nearby landmark (optional)" aria-label="Landmark">
+<select name="payment" aria-label="Payment method"><option>Cash on delivery</option><option>Pay at store pickup</option></select>
+<textarea name="note" rows="2" placeholder="Order note (optional)" aria-label="Order note"></textarea>
+<button>Confirm order</button></form><p id="result" role="status"></p></section>
+<section id="faq"><h2>Help</h2><details><summary>How long is delivery?</summary><p>3 to 5 working days across Pakistan.</p></details><details><summary>Is cash on delivery available?</summary><p>Yes.</p></details><details><summary>Can I exchange a size?</summary><p>Yes, within 7 days if the item is unworn.</p></details><details><summary>How do I choose a size?</summary><p>Medium fits a chest of about 38 to 40 inches.</p></details></section>
+<footer><h2>Join our list</h2><form id="join"><input type="email" required placeholder="Your email" aria-label="Email"><button>Subscribe</button></form><p id="joined" role="status"></p><p>Demo store made for a portfolio. Photos from Unsplash.</p></footer>
+<aside id="bag"><div class="row"><h2>Your bag</h2><button id="close">Close</button></div><div id="items"></div><div class="row"><input id="code" placeholder="Discount code" aria-label="Discount code"></div><h3 id="total"></h3><button id="checkout">Checkout</button></aside>
+<script src="script.js"></script></body></html>
